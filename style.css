@@ -126,3 +126,10 @@ footer {
   text-align: center;
   background: black;
 }
+.hero-content h1,
+.hero-content .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: 8px;
+}
